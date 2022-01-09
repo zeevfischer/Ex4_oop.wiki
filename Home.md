@@ -8,8 +8,10 @@ ass well as a short video of the game when run: https://youtu.be/CdOY5iiUH3g
 
 
 The folowing is a UML of this progect  
-NOTE: the markd parts are new to this progect and the unmarked are from Ex3_oop  
+NOTE: the marked parts were specially made for this project and the unmarked are from last assigment
+
 <img src="https://github.com/zeevfischer/Ex4_oop/blob/main/wikidata/uml%20Ex4.jpg" alt="" width="800" height="500">  
+
 ## results
 <img src="https://github.com/zeevfischer/Ex4_oop/blob/main/wikidata/%D7%A6%D7%99%D7%9C%D7%95%D7%9D%20%D7%9E%D7%A1%D7%9A%202022-01-09%20040240.jpg" alt="" width="800" height="500">  
 
