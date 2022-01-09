@@ -3,7 +3,10 @@
 Welcome to the Ex4_oop wiki!
 This project is the last assignment of the object-oriented course 2021/2 at ariel university  
 here we will explan abit more about each class  
-and show our result for each case 0-15 
+and show our result for each case 0-15  
 
+The folowing is a UML of this progect  
+NOTE: the markd parts are new to this progect and the unmarked are from Ex3_oop  
+<img src="https://github.com/zeevfischer/Ex4_oop/blob/main/wikidata/uml%20Ex4.jpg" alt="" width="800" height="500">  
 
 
