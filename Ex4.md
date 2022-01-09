@@ -1,7 +1,24 @@
 ## Ex4
-this is the runnig file 
-to run the code you need to enter in the cmd 
-python3 Ex4.py x
-while x is the case number you want to run
+this is the runnig file  
+### How to run the game
+There are tew main ways to start the game 
+#### option 1 
+step 1: downlode the folowing content of this reposetor to your laptop  
+step 2: place all the fille in a progect folder ass is note changnig any fill or order can couses problems  
+step 3: open the terminal in your work space (pycharm for exampel)  
+step 4: run the folowing: python Ex4.py 11   
 
-![](https://i.pinimg.com/originals/4d/db/63/4ddb63b4f6f2775080cdfd01fb28898e.gif)
+#### option 2
+folow step 1,2 above  
+make shore to locate the server and the data folder in the same folder  
+step 3: run cmd in your folder  
+step 4: enter python3 Ex4.py 11
+
+NOTE: in step: 4 "11" is the stage number and can alsow be 0-15  
+NOTE: the terminal path way shold match your curent worck space location  
+NOTE: The folowing picture a fix to a comeon problem (ModuleNotFoundError: No module named 'pygame')  
+![how to ](https://user-images.githubusercontent.com/92921822/148664097-ba1eb39c-abf7-48ff-9049-4faac231f522.jpg)
+### how to fix:
+step 1: pip install pygame  
+step 2: a update command may be sugjested (optinal)  
+step 3: run python Ex4.py 11 and enjoy  
