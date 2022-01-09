@@ -6,5 +6,5 @@ agent info:
 * agent value
 * agent src - the sorce of the agent 
 * agent dest - the destenation of the agent
-* agent pos - the curent position of the agent
-![](https://static.wikia.nocookie.net/sonicpokemon/images/8/8c/Ashanime.png/)
+* agent pos - the curent position of the agent  
+<img src="https://static.wikia.nocookie.net/sonicpokemon/images/8/8c/Ashanime.png" alt="" width="600" height="800">
