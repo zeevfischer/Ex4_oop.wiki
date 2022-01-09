@@ -1,4 +1,10 @@
 ### agent
-agent created to represent a player that need to catch pokemons
-contain the simple properties of the agent such as id, value and etc.
+The agent represents a player that needs to catch all the pokemons  
+The infurmation about the agent is given by the server via json fill 
+agent info:  
+* agent id
+* agent value
+* agent src - the sorce of the agent 
+* agent dest - the destenation of the agent
+* agent pos - the curent position of the agent
 ![](https://static.wikia.nocookie.net/sonicpokemon/images/8/8c/Ashanime.png/)
