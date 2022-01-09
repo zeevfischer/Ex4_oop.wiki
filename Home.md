@@ -2,12 +2,12 @@
 
 Welcome to the Ex4_oop wiki!
 This project is the last assignment of the object-oriented course 2021/2 at ariel university  
-here we will explan abit more about each class  
+here we will explain a bit more about each class  
 and show our result for each case 0-15  
 ass well as a short video of the game when run: https://youtu.be/CdOY5iiUH3g
 
 
-The folowing is a UML of this progect  
+The following is a UML of this project  
 NOTE: the marked parts were specially made for this project and the unmarked are from last assigment
 
 <img src="https://github.com/zeevfischer/Ex4_oop/blob/main/wikidata/uml%20Ex4.jpg" alt="" width="800" height="500">  
