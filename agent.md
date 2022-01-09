@@ -1,6 +1,6 @@
 ## agent
 The agent represents a player that needs to catch all the pokemons  
-The infurmation about the agent is given by the server via json fill  
+The information about the agent is given by the server via json file  
 ### agent info:  
 * agent id
 * agent value
